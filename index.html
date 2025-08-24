@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Personal Dashboard</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <h1>Personal Dashboard</h1>
+
+  <div class="row">
+    <input id="title" placeholder="Title *" class="grow"/>
+    <button id="add">Add</button>
+    <button id="clearAll" class="warn">Clear</button>
+  </div>
+
+  <div class="row">
+    <input id="q" class="grow" placeholder="Search by title"/>
+    <select id="sortBy">
+      <option value="createdAt">time</option>
+      <option value="title">title</option>
+    </select>
+    <select id="sortDir">
+      <option value="desc">↓</option>
+      <option value="asc">↑</option>
+    </select>
+  </div>
+
+  <ul id="list"></ul>
+  <small id="stats"></small>
+
+  <script src="script.js"></script>
+</body>
+</html>
